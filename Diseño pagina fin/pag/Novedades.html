@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo CATVINYL</title>
+    <link rel="stylesheet" href="css/Novedades.css">
+</head>
+<body>
+    <header class="header">
+        
+        <div class="menu container">
+            <a href="#" class="logo">CATVINYL</a>
+            <input type="checkbox" id="menu"/>
+            <label for="menu">
+                 <img src="img/menu.png" class="menu-icono" alt="menu" >
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Catalogo.html">Catálogo</a></li>
+                    <li><a href="Merch.html">Merch</a></li>
+                    <li><a href="Contactanos.html">Contáctanos</a></li>
+                    <li><a href="Novedades.html">Novedades</a></li>  
+                </ul>
+            </nav>
+        
+         <div>
+            <ul>
+                <li class="submenu">
+                    <img id="img-carrito" src="carrito.png" width="30px" height="30px">
+                    <div id="carrito">
+                        <table id="lista-carrito">
+                            <thead>
+                                <tr>
+                                    <th>Imagen</th>
+                                    <th>Nombre</th>
+                                    <th>Precio</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                        <a href="#" id="vaciar-carrito" class="btn-3">Vaciar carrito</a>
+                    </div>
+
+                </li>
+            </ul>
+         </div>
+        </div>
+        
+    </header>
+    <section class="zona1"></section>
+    <div class="header-content container">
+        <div class="header-txt">
+          
+           
+        </div>
+    </div>      
+</header>
+
+<div id="container_3"> 
+    <header>
+        <h1> Blog CatVynil </h1>
+    </header>
+
+    <div class="clear"> </div>
+
+</div>
+
+
+
+<section id="contenido">
+    <article class="articulo">
+        <h2> Título del artículo </h2>
+        <p> Texto del artículo </p>
+    </article>
+
+    <article class="articulo">
+        <h2> Título del artículo </h2>
+        <p> Texto del artículo </p>
+    </article>
+
+    <article class="articulo">
+        <h2> Título del artículo </h2>
+        <p> Texto del artículo </p>
+    </article>
+
+    <article class="articulo">
+        <h2> Título del artículo </h2>
+        <p> Texto del artículo </p>
+    </article>
+</section>
+
+<aside>
+    <h1> Que buscas </h1>
+    <form> 
+        <input type="text"/>
+        <input type="submit" value="buscar"/>
+    </form>
+</aside>
+    
+
+<div class="clear"> </div>
+
+<footer>
+    Noticias mas recientes &copy; 2024
+</footer>
+
+
+    <script src="jv/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+      </script>
+          <script type="text/javascript">
+            window.addEventListener("scroll", function(){
+                var header = document.querySelector("header");
+                header.classList.toggle("abajo",window.scrollY>0);
+            })
+        </script>
+    
+
+    
+</body>
+</html>
